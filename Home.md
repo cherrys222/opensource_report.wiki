@@ -57,7 +57,7 @@
 [Open Source] (https://github.com/loaded02/TV_RemoteControl)
 
 ## 문의
-# e-mail
+### e-mail
 - cherrys222@naver.com
-# development
+### development
 - 대구대학교 류경민,이형진
