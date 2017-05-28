@@ -65,3 +65,5 @@
 - cherrys222@naver.com
 ### development
 - 대구대학교 류경민,이형진
+
+Copyright(c) 2017 By RyuKyeongMin All rights Reserved.
