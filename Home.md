@@ -35,7 +35,7 @@
 
 ![](http://cafefiles.naver.net/MjAxNzA1MjlfMjYw/MDAxNDk1OTk1NTg4MDQz.I-b9QVg8pPaUOs1hrri7HM9N7CwPvABLDjDHL4y_4aQg.T5y5aaz1FZjsaqHwIswoWS9rF2TxzDvAN0iDxjo-0K4g.JPEG.cherrys222/%EC%82%AC%EC%A7%844.jpg)
 
-[화면비율조정] 4:3,16:9,2,35:1로 Display의 사이즈에 변화를 주어 화면비율기능을 활성화한 내용이다.***
+**[[화면비율조정]]*** 4:3,16:9,2,35:1로 Display의 사이즈에 변화를 주어 화면비율기능을 활성화한 내용이다.> 
 [즐겨찾기] 자신이 원하는 채널을 등록하여, 최상단에 표시하도록 하는 기능이다.
 [프로필관리] 각 프로필마다 다른 설정으로, 각각의 설정을 개별화시킨 내용이다.
 
