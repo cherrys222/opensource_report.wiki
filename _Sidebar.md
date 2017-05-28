@@ -1,4 +1,4 @@
-- [[Home]]
+- [Wiki](https://github.com/cherrys222/opensource_report/wiki/DaeguUniversity-Team-Project)
 - [목차](https://github.com/cherrys222/opensource_report/wiki#%EB%AA%A9%EC%B0%A8)
 - [개요](https://github.com/cherrys222/opensource_report/wiki#%EA%B0%9C%EC%9A%94)
 - [프로젝트](https://github.com/cherrys222/opensource_report/wiki#%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-%EC%9A%94%EC%95%BD-%EB%B0%8F-%EA%B5%AC%ED%98%84%EB%82%B4%EC%9A%A9)
