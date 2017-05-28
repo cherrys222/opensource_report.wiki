@@ -1,5 +1,5 @@
 - [[Home]]
-- [[목차]](https://github.com/cherrys222/opensource_report/wiki#%EB%AA%A9%EC%B0%A8)
+- [목차](https://github.com/cherrys222/opensource_report/wiki#%EB%AA%A9%EC%B0%A8)
 - [[개요]](https://github.com/cherrys222/opensource_report/wiki#%EA%B0%9C%EC%9A%94)
 - [[프로젝트]](https://github.com/cherrys222/opensource_report/wiki#%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-%EC%9A%94%EC%95%BD-%EB%B0%8F-%EA%B5%AC%ED%98%84%EB%82%B4%EC%9A%A9)
   - [[채널검색]](https://github.com/cherrys222/opensource_report/wiki#%EC%B1%84%EB%84%90-%EA%B2%80%EC%83%89-%ED%9B%84-%EC%B1%84%EB%84%90-%ED%91%9C%EC%8B%9C-%EB%B0%8F-%EB%8F%99%EC%8B%9C%EC%86%A1%EC%B6%9Cpippicture-in-picture)
