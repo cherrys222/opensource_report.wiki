@@ -53,8 +53,8 @@
 **[프로그램 개발에 사용된 소스의 양]**
 
 ## 문서링크
-[Home] (https://github.com/cherrys222/opensource_report)
-[Open Source] (https://github.com/loaded02/TV_RemoteControl)
+[Home](https://github.com/cherrys222/opensource_report)
+[OpenSource](https://github.com/loaded02/TV_RemoteControl)
 
 ## 문의
 ### e-mail
