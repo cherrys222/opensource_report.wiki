@@ -48,13 +48,13 @@
 
 ## 개발환경
 
-# **[개발은 java eclipse로 swing을 이용하여 개발을 진행하였으며, 오픈소스를 사용했습니다.]**
+### **[개발은 java eclipse로 swing을 이용하여 개발을 진행하였으며, 오픈소스를 사용했습니다.]**
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA1MjlfMjgy/MDAxNDk1OTk2NjQyNzg2.2mwc2tti4MD7o4QgTkbePxUOWeACY2t9LaVq-tGJy1Yg.c174mEsVAKnuWI-IavEJok_HHwrANly8IcWoQ6FWSqsg.JPEG.cherrys222/%EB%A9%94%EC%9D%B8.jpg?type=w740)
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA1MjlfNTYg/MDAxNDk1OTk1NTg4MTE5.O8e7P0NrXbYkMPwp3e9uY4rkEFxZJei32TED7wPl0KMg.YMBUdSSJxKZjZmJ-c22xeMoAb64NTfx1q7g3MrTTv0og.JPEG.cherrys222/%EC%82%AC%EC%A7%845.jpg?type=w740)
 
-**[프로그램 개발에 사용된 소스의 양]**
+* **[프로그램 개발에 사용된 소스의 양]**
 
 ## 문서링크
 [Home](https://github.com/cherrys222/opensource_report)
